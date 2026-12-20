@@ -255,17 +255,6 @@ print(ResultsTable.interval_table(active, window_start, t_grid, n_tp_w, m, Phi, 
 
 ---
 
-## Troubleshooting
-
-| Message | Likely cause and fix |
-|---|---|
-| `NameError: name '...' is not defined` | A function needs `Phi`, `alpha` or `eigenvalues` passed in. Check the signatures above. |
-| `fit_window: pseudo-inverse check off by ...` | A window is poorly conditioned (nearly dependent modes). Try a larger `tol_dmd`/`tol_xi`, a wider window (`n_tp_w`) or smoother data. |
-| Too many modes in every window | Data are noisy or the window is too narrow. Smooth the data, tighten the solver tolerances or increase `n_tp_w`. |
-| Shape errors in `CubicSpline` or `window_snapshots` | `x` is transposed. It must be `(n_species, n_times)` with `axis=1`. |
-
----
-
 ## References
 
 This project is based on the method and supplementary code of the following works:
