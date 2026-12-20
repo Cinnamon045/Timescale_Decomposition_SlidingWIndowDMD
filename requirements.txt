@@ -1,0 +1,8 @@
+# Packages needed to run SlidingWindowDMD.py and the main_*.py scripts
+# Tested with Python 3.15.3 and the versions shown
+# Install with:  uv pip install -r requirements.txt
+
+numpy>=2.5.5
+scipy>=1.18.1
+pandas>=3.1.2
+matplotlib>=3.11.2
