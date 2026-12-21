@@ -11,7 +11,7 @@ The two can be compared on toy models where the answer is known, then the DMD ap
 
 ## Repository contents
 
-| File | Purpose |
+| File | Description |
 |---|---|
 | `SlidingWindowDMD.py` | Library: all classes and functions described below |
 | `main_Toy_Model_1_Jacobian.py` | Toy Model 1, analytical approach |
